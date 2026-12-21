@@ -24,8 +24,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          zip=ScudoSMS-1.10.3-scudo.8-sorgenti.zip
-          printf '%s  %s\n' 'e7f078d865b6f5e3580a5c57f510c1025c03ff352882bc5d971b3d722b9bbdae' "$zip" | sha256sum --check -
+          zip=ScudoSMS-1.10.3-scudo.9-sorgenti.zip
+          printf '%s  %s\n' '22855b564e1a443393a8d51865c9e1c7ca46f8cee4b756235e243708663501ba' "$zip" | sha256sum --check -
           unzip -q "$zip" -d "$RUNNER_TEMP/progetto"
           cd "$RUNNER_TEMP/progetto/ScudoSMS"
           sed -i 's/\r$//' gradlew
